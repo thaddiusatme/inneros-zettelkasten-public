@@ -1,0 +1,57 @@
+{
+  "overview": {
+    "total_notes": 212,
+    "total_words": 50027,
+    "average_words_per_note": 236.0,
+    "average_quality_score": 0.36,
+    "notes_with_ai_summaries": 0,
+    "total_internal_links": 222,
+    "average_links_per_note": 1.0
+  },
+  "distributions": {
+    "note_types": {
+      "permanent": 64,
+      "unknown": 101,
+      "SOP": 1,
+      "literature": 3,
+      "MOC": 8,
+      "fleeting": 33,
+      "review": 1,
+      "unknown_type": 1
+    },
+    "note_status": {
+      "published": 14,
+      "unknown": 68,
+      "active": 8,
+      "draft": 26,
+      "inbox": 61,
+      "promoted": 6,
+      "idea": 28,
+      "pending": 1
+    }
+  },
+  "quality_metrics": {
+    "high_quality_notes": 18,
+    "medium_quality_notes": 66,
+    "low_quality_notes": 128,
+    "quality_distribution": {
+      "min": 0.0,
+      "max": 0.7792,
+      "avg": 0.3579462264150944
+    }
+  },
+  "temporal_analysis": {
+    "notes_with_dates": 114,
+    "date_range": {
+      "earliest": "2024-07-27T16:30:00",
+      "latest": "2025-07-27T17:30:00"
+    }
+  },
+  "recommendations": [
+    "Consider improving 128 low-quality notes by adding tags, links, or more content",
+    "Add tags to 117 untagged notes for better organization",
+    "Consider adding more internal links to create connections between notes",
+    "Generate AI summaries for 26 long notes to improve accessibility",
+    "Process 61 notes in inbox status - consider promoting to permanent notes"
+  ]
+}
