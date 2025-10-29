@@ -9,7 +9,7 @@ youtube-transcript-api==0.6.2
 
 # YouTube Data API v3 (Official API)
 google-api-python-client==2.108.0
-google-auth-httplib2==0.1.1
+google-auth-httplib2==0.2.0
 google-auth-oauthlib==1.1.0
 
 # Data processing
