@@ -24,7 +24,7 @@ pytest-cov==6.0.0
 flask==3.1.0
 
 # Utilities
-python-dateutil==2.9.0
+python-dateutil==2.9.0.post0
 requests==2.31.0  # Required by ollama_client.py for AI API calls
 apscheduler==3.10.4  # Required by automation daemon for scheduled tasks
 watchdog==3.0.0  # Required by file_watcher.py for filesystem monitoring
